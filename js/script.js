@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
     const tail = answered === quizCards.length
-      ? ' right, out of ' + quizCards.length + '.'
+      ? ' right.'
       : ' right, so far.';
     scoreEl.innerHTML = 'You got <em>' + correct + ' of ' + answered + '</em>' + tail;
   };
