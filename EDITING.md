@@ -39,6 +39,7 @@ Each video is **one line**. Find the section you want and copy an existing line:
 | `data-orientation` | Leave it out for vertical (Shorts). Add `data-orientation="wide"` for a normal landscape video. Also accepts `"square"` and `"portrait"`. |
 | `data-answer` | The quiz answer: `ai`, `real` or `mix`. **Leave it out and that card has no question on it.** |
 | `data-reveal` | The sentence shown after someone guesses, e.g. "Only the three testimonials were filmed." |
+| `data-note` | A line of context under the title: what it was made with, how it performed. Used on the TV commercials. |
 
 **To find a video ID:** from `https://youtube.com/shorts/K6O6zPC6_rU?feature=share`
 the ID is `K6O6zPC6_rU` — everything between the last `/` and the `?`.

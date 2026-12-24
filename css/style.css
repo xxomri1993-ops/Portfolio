@@ -1149,6 +1149,20 @@ main {
 
 /* The performance line — the reason a client keeps reading, so the figure leads
    and the context sits under it rather than beside it. */
+/* The line under a title: what the spot was made with and how it performed.
+   Capped in measure so it stays readable under a wide card rather than running
+   the full width of the video. */
+.video-note {
+  margin-top: 7px;
+  max-width: 54ch;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  font-weight: 300;
+  color: var(--text-dim);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
 .video-result {
   display: flex;
   flex-direction: column;

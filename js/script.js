@@ -154,6 +154,14 @@ document.addEventListener('DOMContentLoaded', () => {
     label.textContent = title;
     meta.appendChild(label);
 
+    // A line of context under the title: what it was made with, how it did.
+    if (card.dataset.note) {
+      const note = document.createElement('p');
+      note.className = 'video-note';
+      note.textContent = card.dataset.note;
+      meta.appendChild(note);
+    }
+
     // The result is the thing a prospective client is actually reading, so the
     // figure is set large and whatever follows the separator becomes its caption.
     if (card.dataset.result) {
